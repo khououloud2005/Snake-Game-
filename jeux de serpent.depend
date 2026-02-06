@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1770301957 source:c:\users\lenovo\downloads\jeux de serpent\jeux de serpent\main.c
+	<raylib.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	<raygui.h>
+
+1744323378 c:\users\lenovo\downloads\raylib-4.5.0_win64_mingw-w64\raylib-4.5.0_win64_mingw-w64\include\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
